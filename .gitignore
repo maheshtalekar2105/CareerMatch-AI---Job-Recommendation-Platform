@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Private resumes and uploads
+*.pdf
+uploads/
+resumes/
+
+# Original dataset
+jobdata.csv
+
+# Temporary files
+*.log
+.DS_Store
